@@ -124,7 +124,7 @@ interface Car extends Vehicle {
 }
 
 // 17) Crea un oggetto che implementi l'interfaccia Auto.
-const car: car = {
+const car: Car = {
   brand: "BMW",
   year: 2025,
 };
